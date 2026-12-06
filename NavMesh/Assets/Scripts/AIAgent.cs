@@ -3,23 +3,14 @@ using UnityEngine.AI;
 
 public class AIAgent : MonoBehaviour
 {
-    [SerializeField]
-    private AIAgentTarget target = null;
-
     private NavMeshAgent agent = null;
-
-    private Vector3 prevTarget = Vector3.zero;
 
     private void Awake()
     {
         agent = GetComponent<NavMeshAgent>();
     }
-    private void Update()
+    public void SetDestination(Vector3 destination)
     {
-        if ((prevTarget - target.transform.position).sqrMagnitude > 0.0f)
-        {
-            agent.SetDestination(target.transform.position);
-            prevTarget = target.transform.position;
-        }
+        agent.SetDestination(destination);
     }
 }
