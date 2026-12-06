@@ -1,2 +1,2 @@
 # IMPORTANT
-- For the multiplayer platformer, its on "releases", (file too big)
+- Stealth game is on "Nav Mesh" AND releases
