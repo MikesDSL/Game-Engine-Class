@@ -11,7 +11,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField]
     private float jumpSpeed = 10.0f;
     [SerializeField]
-    private SphereCollider visibilityTarget = null;
+    private CapsuleCollider visibilityTarget = null;
 
     [SerializeField]
     private GroundCheck groundCheck = null;

@@ -30,7 +30,7 @@ public class AiAgentPerception : MonoBehaviour
             RaycastHit hitInfo;
             if (Physics.Raycast(startPos, dir, out hitInfo, viewDistance))
             {
-                targetHidden = !target.GetComponent<SphereCollider>().enabled;
+                targetHidden = !target.GetComponent<CapsuleCollider>().enabled;
                 if (hitInfo.collider != null && hitInfo.collider.gameObject == target && Vector3.Dot(dir, transform.forward) > 0.0f)
                 {
                     canSeeTarget = true;
