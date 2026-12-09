@@ -1,2 +1,3 @@
 # IMPORTANT
-- Stealth game is on "Nav Mesh" AND releases
+- Stealth game is on "Nav Mesh"
+- Also ignore the "releases", its a zip now
